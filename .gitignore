@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+#Raw and processed datasets (never push large CSVs)
+data/
+
+#python bytecode cache
+__pycache__/
+*.py[cod]
+
+#jupyter Notebook temporary backups
+.ipynb_checkpoints/
+
+#Secret keys / environment varaibles
+.env
